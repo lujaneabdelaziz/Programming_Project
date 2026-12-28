@@ -62,9 +62,9 @@ int main(int argc, char *argv[]) {
     fillMatrix(a, 2, 2, aRe, aIm);
     fillMatrix(b, 2, 2, bRe, bIm);
     addMatrices(a, b, result);
-    check("Complex add", "[2 0;2+5i 1i]", matrixToString(result));
+    check("Complex add", "[2 0;2+i5 i1]", matrixToString(result));
     subtractMatrices(a, b, result);
-    check("Complex sub", "[4i 6-8i;-2+5i -12-1i]", matrixToString(result));
+    check("Complex sub", "[i4 6-i8;-2+i5 -12-i1]", matrixToString(result));
 
     // 1 x 1
     float five[] = {5}, minusFive[] = {-5};
